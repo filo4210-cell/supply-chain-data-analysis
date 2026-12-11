@@ -52,4 +52,5 @@ Date, SKU_ID, Warehouse_ID, Supplier_ID, Region, Units_Sold, Inventory_Level, In
  Author
  -------------------------------------------
  Kucharovič Filip
-
+email:f.kucharovic@outlook.sk
+LinkedIN:www.linkedin.com/in/filip-kucharovič-3788b9308
