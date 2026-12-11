@@ -1,0 +1,11 @@
+﻿Supplier_ID;Avg_Lead_Time_Days;Min_Lead_Time_Days;Max_Lead_Time_Days;Lead_Time_Category;SKU_Count
+SUP_1;8;3;14;Normal;23
+SUP_10;7;2;14;Normal;21
+SUP_2;8;2;14;Normal;21
+SUP_3;8;2;14;Normal;20
+SUP_4;8;3;14;Normal;22
+SUP_5;6;2;13;Fast;21
+SUP_6;7;2;14;Normal;16
+SUP_7;7;2;14;Normal;29
+SUP_8;8;2;14;Normal;22
+SUP_9;8;2;14;Normal;16
