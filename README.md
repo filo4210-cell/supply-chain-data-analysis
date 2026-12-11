@@ -7,12 +7,12 @@ End-to-end Supply Chain Data Analysis project using SQL Server and Power BI. Foc
 
 🛠️ Tools & Technologies Used
 ---------------------------------------------
-MS SQL Server / SSMS
-MS Power BI
-DAX
-MS Excel (for processing data in csv format)
-Jamovi (only for correlation)
-Github
+1.MS SQL Server / SSMS
+2.MS Power BI
+3.DAX
+4.MS Excel (for processing data in csv format)
+5.Jamovi (only for correlation)
+6.Github
 
 🎯 Business Questions
 ---------------------------------------------
